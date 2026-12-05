@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DanVex — Maîtrise du climat professionnel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&family=Manrope:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="progress"></div>
+<div id="glow"></div>
+<div class="grid-bg"></div>
+
+<nav id="nav">
+  <a href="#top" class="logo"><i></i>DANVEX</a>
+  <div class="menu" id="menu">
+    <a href="#produits">Produits</a>
+    <a href="#selection">Sélection</a>
+    <a href="#services">Services</a>
+    <a href="#reseau">Concessionnaires</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Contacts</a>
+  </div>
+  <div class="nav-r">
+    <div class="lang"><span class="on">FR</span><span>EN</span><span>DE</span><span>ES</span><span>IT</span></div>
+    <a href="#contact" class="btn btn-p">Devis gratuit</a>
+    <button class="burger" id="burger" aria-label="Menu">☰</button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <canvas id="flow"></canvas>
+  <div class="wrap">
+    <div>
+      <span class="tag"><b></b>Ingénierie finlandaise · depuis 1996</span>
+      <h1>
+        <span class="line"><span>L'air maîtrisé.</span></span>
+        <span class="line"><span class="grad">Au pourcent</span></span>
+        <span class="line"><span>près.</span></span>
+      </h1>
+      <p class="lead">Déshumidificateurs, humidificateurs et pompes à chaleur professionnels pour piscines, industrie et HVAC. Plus de 50 modèles, livrés depuis nos stocks en France et à Dubaï.</p>
+      <div class="cta">
+        <a href="#selection" class="btn btn-p">Calculer mon besoin →</a>
+        <a href="#produits" class="btn btn-g">Voir le catalogue</a>
+      </div>
+    </div>
+
+    <div class="hud" id="hud">
+      <div class="hud-top"><span>DanVex Control · Piscine 01</span><span class="live">● LIVE</span></div>
+      <div class="gauge">
+        <svg viewBox="0 0 200 200">
+          <defs><linearGradient id="gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3ee6ff"/><stop offset="1" stop-color="#7b5cff"/></linearGradient></defs>
+          <circle cx="100" cy="100" r="86" fill="none" stroke="rgba(255,255,255,.06)" stroke-width="10"/>
+          <circle cx="100" cy="100" r="86" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="1" stroke-dasharray="2 6" transform="scale(.82) translate(22 22)"/>
+          <circle id="arc" cx="100" cy="100" r="86" fill="none" stroke="url(#gg)" stroke-width="10" stroke-linecap="round" stroke-dasharray="540" stroke-dashoffset="540"/>
+        </svg>
+        <div class="val"><div class="num"><span id="rh">85</span><small>%</small></div><div class="lbl">HUMIDITÉ RELATIVE</div></div>
+      </div>
+      <div class="hud-row">
+        <div class="cell"><div class="k">Air</div><div class="v" id="tA">29.4°</div></div>
+        <div class="cell"><div class="k">Eau</div><div class="v">28.0°</div></div>
+        <div class="cell"><div class="k">Débit</div><div class="v" id="flowv">0 L/h</div></div>
+      </div>
+      <svg class="spark" viewBox="0 0 300 46" preserveAspectRatio="none"><polyline id="spark" fill="none" stroke="#3ee6ff" stroke-width="2" points=""/></svg>
+      <div class="status" id="status">▲ Déshumidification en cours…</div>
+    </div>
+  </div>
+  <div class="scroll-hint mono"><i></i>SCROLL</div>
+</header>
+
+<div class="marquee"><div class="mq-track" id="mq">
+  <span>Compresseur Inverter</span><span>Filtre HEPA H13</span><span>Stérilisation UV</span><span>Ioniseur</span><span>Réfrigérant R-290</span><span>Modbus BMS</span><span>Support 24/7</span>
+</div></div>
+
+<!-- PRODUCTS -->
+<section id="produits">
+  <div class="wrap">
+    <div class="sec-h reveal">
+      <div><div class="eyebrow">// Catalogue</div><h2>Une gamme pour chaque<br>mètre cube d'air.</h2></div>
+      <p>Condensation, adsorption, ultrasons, inverter. Des unités murales aux systèmes industriels gainables — conçues pour fonctionner 24h/24.</p>
+    </div>
+    <div class="prods">
+      <a href="#contact" class="card hero-p tilt reveal">
+        <div class="shine"></div>
+        <div class="txt">
+          <span class="idx mono">01 / 04 · DÉSHUMIDIFICATEURS</span>
+          <h3>Condensation, adsorption et gainables — jusqu'à 1 000 L/jour.</h3>
+          <p>Muraux et au sol Inverter, gainables, industriels mobiles et fixes, à adsorption et commercial DEH-1000P. Pour piscines, entrepôts, caves et production.</p>
+          <div class="specs">
+            <div><b>1 000</b><span>L / jour max</span></div>
+            <div><b>32–960</b><span>L/j gainables</span></div>
+            <div><b>6</b><span>familles</span></div>
+          </div>
+          <ul><li>Inverter</li><li>Adsorption</li><li>Gainable</li><li>Industriel</li><li>DEH-1000P</li></ul>
+          <span class="more">Explorer la gamme <i>→</i></span>
+        </div>
+        <div class="ph"><img src="img/deshumidificateurs.jpg" alt="Gamme de déshumidificateurs DanVex" loading="lazy" decoding="async"><i class="scan"></i><i class="corner tl"></i><i class="corner tr"></i><i class="corner br"></i></div>
+      </a>
+      <a href="#contact" class="card photo tilt reveal d1">
+        <div class="shine"></div>
+        <div class="ph"><img src="img/humidificateur-hum.jpg" alt="Humidificateur ultrasonique DanVex série HUM" loading="lazy" decoding="async"><i class="scan"></i><i class="corner tl"></i><i class="corner tr"></i><span class="chip">3–18 L/h</span></div>
+        <div class="body">
+          <span class="idx mono">02 / 04 · SÉRIE HUM</span>
+          <h3>Humidificateurs ultrasoniques</h3>
+          <p>Six configurations de 72 à 432 L/jour. Caisson inox, hygrostat déporté, Modbus RTU RS-485.</p>
+          <span class="more">Découvrir <i>→</i></span>
+        </div>
+      </a>
+      <a href="#contact" class="card photo tilt reveal d2">
+        <div class="shine"></div>
+        <div class="ph"><img src="img/pompe-a-chaleur-aw.jpg" alt="Pompes à chaleur air-eau DanVex AW" loading="lazy" decoding="async"><i class="scan"></i><i class="corner tl"></i><i class="corner tr"></i><span class="chip">9–25 kW</span></div>
+        <div class="body">
+          <span class="idx mono">03 / 04 · SÉRIE AW</span>
+          <h3>Pompes à chaleur air-eau</h3>
+          <p>Full Inverter monobloc, R-32, fonctionne jusqu'à −25 °C, ECS jusqu'à 60 °C, Wi-Fi + Modbus.</p>
+          <span class="more">Découvrir <i>→</i></span>
+        </div>
+      </a>
+      <a href="#contact" class="card photo tilt reveal d3">
+        <div class="shine"></div>
+        <div class="ph"><img src="img/gainable-dd-fx.jpg" alt="Système gainable DanVex DD-FX" loading="lazy" decoding="async"><i class="scan"></i><i class="corner tl"></i><i class="corner tr"></i><span class="chip">92–360 L/j</span></div>
+        <div class="body">
+          <span class="idx mono">04 / 04 · SÉRIE DD-FX</span>
+          <h3>Contrôle climatique gainable</h3>
+          <p>Split System Inverter avec pompe à chaleur et humidification — climat complet dans un seul réseau.</p>
+          <span class="more">Découvrir <i>→</i></span>
+        </div>
+      </a>
+      <div class="card reveal" style="grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap">
+        <div><span class="idx mono">+ Accessoires</span><h3 style="margin-bottom:0">Pièces détachées & applications</h3></div>
+        <a href="#contact" class="btn btn-g">Demander une pièce →</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SELECTOR -->
+<section id="selection" style="padding-top:40px">
+  <div class="wrap">
+    <div class="sec-h reveal">
+      <div><div class="eyebrow">// Sélection d'équipement</div><h2>Trouvez la capacité<br><span class="grad">en 10 secondes.</span></h2></div>
+      <p>Indiquez les paramètres de votre bassin : nous estimons l'évaporation et la puissance de déshumidification nécessaire.</p>
+    </div>
+    <div class="selector">
+      <div class="panel reveal">
+        <div class="field">
+          <div class="field-h"><label for="area">Surface du bassin</label><output id="areaO">60 m²</output></div>
+          <input type="range" id="area" min="10" max="600" step="5" value="60">
+        </div>
+        <div class="field">
+          <div class="field-h"><label for="wt">Température de l'eau</label><output id="wtO">28 °C</output></div>
+          <input type="range" id="wt" min="24" max="34" step="1" value="28">
+        </div>
+        <div class="field">
+          <div class="field-h"><label>Type de piscine</label></div>
+          <div class="seg" id="ptype">
+            <button data-v="0.13" class="on">Privée</button>
+            <button data-v="0.2">Hôtel</button>
+            <button data-v="0.28">Publique</button>
+          </div>
+        </div>
+        <div class="field" style="margin-bottom:0">
+          <div class="field-h"><label>Couverture de nuit</label></div>
+          <div class="seg" id="cover" style="grid-template-columns:1fr 1fr">
+            <button data-v="0.8" class="on">Oui</button>
+            <button data-v="1">Non</button>
+          </div>
+        </div>
+      </div>
+      <div class="panel result reveal d1">
+        <div class="eyebrow">Capacité recommandée</div>
+        <div class="big-num"><span id="cap">0</span><small> L / 24 h</small></div>
+        <div style="color:var(--mut)">Humidité cible : <b id="target" class="mono" style="color:var(--txt)">40–50 %</b></div>
+        <div class="rec">
+          <div class="rec-row"><span>Évaporation estimée</span><b id="evap">0 kg/h</b></div>
+          <div class="rec-row"><span>Gamme conseillée</span><b id="range" style="color:var(--acc)">—</b></div>
+          <div><div class="rec-row"><span>Charge du système</span><b id="loadT">0%</b></div><div class="bar"><i id="load"></i></div></div>
+        </div>
+        <a href="#contact" class="btn btn-p" style="margin-top:26px;justify-content:center" id="askBtn">Recevoir une offre pour ce projet →</a>
+        <p class="note">Estimation indicative. Un ingénieur DanVex valide chaque sélection gratuitement.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section style="padding-top:20px">
+  <div class="wrap">
+    <div class="stats reveal">
+      <div class="stat"><div class="n"><span class="count" data-to="50">0</span>+</div><div class="t">modèles d'équipement</div></div>
+      <div class="stat"><div class="n"><span class="count" data-to="30">0</span></div><div class="t">ans d'expertise climatique</div></div>
+      <div class="stat"><div class="n">24/7</div><div class="t">centre d'assistance</div></div>
+      <div class="stat"><div class="n"><span class="count" data-to="2">0</span></div><div class="t">entrepôts : France & Dubaï</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="wrap">
+    <div class="sec-h reveal">
+      <div><div class="eyebrow">// Service</div><h2>Du devis à la mise<br>en service.</h2></div>
+      <p>Nous accompagnons installateurs, intégrateurs et exploitants sur toute la durée de vie de l'équipement.</p>
+    </div>
+    <div class="svc">
+      <div class="card tilt reveal"><div class="shine"></div><div class="mini-ico"><svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></div><h3>Livraison depuis stock</h3><p>Expédition dans les délais depuis nos entrepôts.</p></div>
+      <div class="card tilt reveal d1"><div class="shine"></div><div class="mini-ico"><svg viewBox="0 0 24 24"><path d="M4 13a8 8 0 0 1 16 0"/><rect x="2" y="13" width="4" height="6" rx="1.5"/><rect x="18" y="13" width="4" height="6" rx="1.5"/></svg></div><h3>Assistance 24/7</h3><p>Un centre d'aide technique joignable à toute heure.</p></div>
+      <div class="card tilt reveal d2"><div class="shine"></div><div class="mini-ico"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Certificats & licences</h3><p>Documentation complète fournie avec chaque unité.</p></div>
+      <div class="card tilt reveal d3"><div class="shine"></div><div class="mini-ico"><svg viewBox="0 0 24 24"><path d="M2 8l10-5 10 5-10 5z"/><path d="M6 10v5c3 2 9 2 12 0v-5"/></svg></div><h3>Formation</h3><p>Formation de vos équipes après l'installation.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- NETWORK -->
+<section id="reseau" style="padding-top:40px">
+  <div class="wrap">
+    <div class="geo-top reveal">
+      <div>
+        <div class="eyebrow">// Réseau mondial</div>
+        <h2>Deux hubs.<br><span class="grad">Trois continents.</span></h2>
+        <p style="color:var(--mut);margin-top:18px;max-width:460px">Stocks en France et à Dubaï, distributeurs en Europe, au Moyen-Orient et en Afrique. Devenez concessionnaire DanVex.</p>
+      </div>
+      <div class="geo-list">
+        <div class="geo-item" data-hub="0"><i class="dot"></i><b>France</b><span>Entrepôt · EU</span></div>
+        <div class="geo-item" data-hub="1"><i class="dot" style="background:var(--acc2);box-shadow:0 0 12px var(--acc2)"></i><b>Dubaï, EAU</b><span>Entrepôt · MEA</span></div>
+        <div class="geo-item" title="Vue mondiale"><i class="dot" style="background:var(--ok);box-shadow:0 0 12px var(--ok)"></i><b>EU · ME · AF</b><span>Distributeurs</span></div>
+      </div>
+    </div>
+    <div class="mapbox reveal d1" id="mapbox">
+      <canvas id="world"></canvas>
+      <div id="mtip"></div>
+      <div id="zpanel"></div>
+      <i class="br-mark a"></i><i class="br-mark b"></i><i class="br-mark c"></i><i class="br-mark d"></i>
+      <div class="hudc tl">DANVEX · LOGISTICS GRID<br><span class="k">●</span> SYNC <b id="clock">--:--:--</b> UTC</div>
+      <div class="hudc tr">LAT <b id="clat">00.00°</b> · LON <b id="clon">00.00°</b><br>EXPÉDITIONS ACTIVES <b id="ships">0</b></div>
+      <div class="hudc bl"><div class="legend"><span><i style="background:#3ee6ff"></i>Hub France</span><span><i style="background:#7b5cff"></i>Hub Dubaï</span><span><i style="background:#5dffb0"></i>Distribution</span></div></div>
+      <div class="hudc br">PROJ · NATURAL EARTH · ZOOM <b id="zoomv">×1.0</b><br>STOCK · <b style="color:var(--ok)">DISPONIBLE</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap faq">
+    <div class="reveal">
+      <div class="eyebrow">// FAQ</div>
+      <h2>Questions fréquentes.</h2>
+      <p style="color:var(--mut);margin-top:18px">Vous ne trouvez pas la réponse ? Nos ingénieurs répondent sous 24 h.</p>
+      <a href="#contact" class="btn btn-g" style="margin-top:28px">Poser une question</a>
+    </div>
+    <div class="reveal d1" id="qas">
+      <div class="qa open"><button>Quels types de déshumidificateurs existe-t-il ?<span class="pm"></span></button><div class="ans"><div><p>Deux grandes familles : à condensation (le plus courant, idéal au-dessus de 15 °C) et à adsorption, efficaces même à basse température. Chacune existe en version murale, au sol, gainable ou industrielle.</p></div></div></div>
+      <div class="qa"><button>Comment fonctionne un déshumidificateur à condensation ?<span class="pm"></span></button><div class="ans"><div><p>L'air humide passe sur un évaporateur froid : la vapeur se condense en eau, collectée et évacuée. L'air est ensuite réchauffé par le condenseur et soufflé dans la pièce, plus sec.</p></div></div></div>
+      <div class="qa"><button>Quelle humidité viser dans une piscine ?<span class="pm"></span></button><div class="ans"><div><p>Environ 50–60 % pour une piscine publique et 40–50 % pour une piscine privée. Cela protège le bâtiment, limite la condensation et améliore le confort.</p></div></div></div>
+      <div class="qa"><button>Où utilise-t-on les déshumidificateurs industriels ?<span class="pm"></span></button><div class="ans"><div><p>Entrepôts, chantiers, caves, production alimentaire, archives, stations de pompage — partout où l'humidité menace les matériaux, les produits ou les équipements.</p></div></div></div>
+      <div class="qa"><button>Le chlore abîme-t-il l'équipement de piscine ?<span class="pm"></span></button><div class="ans"><div><p>L'air chloré est corrosif. Nos unités pour piscines utilisent des échangeurs et des carrosseries protégés contre la corrosion pour durer dans cet environnement.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" style="padding-top:20px">
+  <div class="wrap">
+    <div class="contact reveal">
+      <div class="contact-l">
+        <div class="eyebrow">// Contact</div>
+        <h2>Parlons de votre<br><span class="grad">projet climatique.</span></h2>
+        <div class="cinfo">
+          <a href="tel:+33613924439"><i>TEL</i>+33 6 13 92 44 39</a>
+          <a href="mailto:commercial.dept@danvex.com"><i>@</i>commercial.dept@danvex.com</a>
+          <div><i>H</i>Lun–Ven · 9:00–18:00</div>
+        </div>
+      </div>
+      <form id="form">
+        <div class="inp"><input id="fn" placeholder=" " required><label for="fn">Nom</label></div>
+        <div class="inp"><input id="fp" type="tel" placeholder=" " required><label for="fp">Téléphone</label></div>
+        <div class="inp"><select id="fprod"><option>Déshumidificateur</option><option>Humidificateur</option><option>Pompe à chaleur</option><option>Pièces détachées</option><option>Devenir concessionnaire</option></select><label for="fprod">Produit</label></div>
+        <div class="inp"><textarea id="fm" rows="4" placeholder=" "></textarea><label for="fm">Message</label></div>
+        <button class="btn btn-p" type="submit">Envoyer la demande →</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div><a href="#top" class="logo" style="padding:0"><i></i>DANVEX</a><p style="color:var(--mut);font-size:14px;margin-top:16px;max-width:300px">Équipement professionnel de traitement de l'air. Marque d'origine finlandaise.</p></div>
+      <div><h4>Produits</h4><a href="#produits">Déshumidificateurs</a><a href="#produits">Humidificateurs</a><a href="#produits">Pompes à chaleur</a><a href="#produits">Pièces détachées</a></div>
+      <div><h4>Service</h4><a href="#services">Garantie</a><a href="#selection">Sélection</a><a href="#services">Livraison</a><a href="#faq">FAQ</a></div>
+      <div><h4>Société</h4><a href="#reseau">À propos</a><a href="#reseau">Concessionnaires</a><a href="#top">Nouvelles</a><a href="#contact">Contacts</a></div>
+    </div>
+    <div class="huge">DANVEX</div>
+    <div class="foot-b"><span>© 1996–2026 DanVex</span><span>FR · EN · DE · ES · IT</span></div>
+  </div>
+</footer>
+<div class="toast" id="toast">✓ Merci ! Un ingénieur vous recontacte rapidement.</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
